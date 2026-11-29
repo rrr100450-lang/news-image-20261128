@@ -1,6 +1,10 @@
 # Sum up 28 November 2026 world news in one image
 
-Entry for make.fun bounty `news-image-20261128`.
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/rrr100450-lang/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/rrr100450-lang/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
+Entry for make.fun bounty `news-image-20261128` — see the [bounty page](https://make.fun/bounty/news-image-20261128).
 $100 reward, 50 places paid: 1st $20, 2nd $12, 3rd $6, 4th-10th $2, 11th-50th $1.20.
 Deadline: Mon 30 Nov 2026 00:00 UTC / 08:00 Beijing.
 
