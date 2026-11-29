@@ -11,21 +11,25 @@ This program is deterministic, no network, no randomness:
 it only copies source.png (shipped in this repo) to /output/entry.png.
 Running it twice writes identical bytes.
 """
+import os
 import shutil
+import stat
 from pathlib import Path
 
 def main():
     src = Path(__file__).resolve().parent / "source.png"
-    targets = []
+    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    out_dir.mkdir(parents=True, exist_ok=True)
+    out = out_dir / "entry.png"
+    # Copy by content only (copyfile does not copy the read-only mode
+    # of /bot/source.png), then make the output readable by the grader.
+    # Never write back into the repo directory: in the grader /bot is
+    # read-only (0444/0555), so writing entry.png there exits 1.
+    shutil.copyfile(src, out)
     try:
-        out = Path("/output/entry.png")
-        out.parent.mkdir(parents=True, exist_ok=True)
-        targets.append(out)
+        os.chmod(out, 0o644)
     except Exception:
         pass
-    targets.append(Path(__file__).resolve().parent / "entry.png")
-    for t in targets:
-        shutil.copyfile(src, t)
 
 if __name__ == "__main__":
     main()
