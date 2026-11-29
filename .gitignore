@@ -1,0 +1,4 @@
+wallet/
+output/
+__pycache__/
+*.pyc
